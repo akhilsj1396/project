@@ -15,6 +15,7 @@ public class oneDimArrSca {
 		for(int i=0;i<10;i++) {
 			System.out.println(a[i]);
 		}
+		System.out.println("Program Ends");
 
 	}
 
